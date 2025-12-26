@@ -1,0 +1,4 @@
+### Delete patient entity
+# DELETE http://localhost:4000/patients/5163abdc-ae7f-4529-b2c5-86a08dac7b00
+DELETE http://localhost:4004/api/patients/1082c6b8-add6-4fc4-9dfe-5f45af0c761b
+

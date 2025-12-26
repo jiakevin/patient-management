@@ -1,0 +1,10 @@
+###
+GRPC localhost:9001/BillingService/CreateBillingAccount
+Content-Type: application/json
+
+{
+  "patientId": "123456",
+  "name": "Kevin Jia 2",
+  "email": "jia_ke@hotmail.com"
+}
+###

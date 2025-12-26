@@ -1,0 +1,14 @@
+### Update patient entity
+PUT http://localhost:4004/api/patients/223e4567-e89b-12d3-a456-426614174014
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "name": "Isabella Walker",
+  "email": "isabella.walker@example.com",
+  "address": "500 Willow St, Springfield",
+  "dateOfBirth": "1987-10-17"
+}
+
+
+###
